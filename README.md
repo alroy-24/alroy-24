@@ -31,6 +31,7 @@ data nobody wants to touch, hunting down the signal, and shipping a model or das
 
 <!-- Auto-updated by .github/workflows/activity.yml — do not edit between the markers. -->
 <!--START_SECTION:activity-->
+1. 🚀 Published release [Live tracker state (encrypted, automated)](https://github.com/alroy-24/Mangrove_Monitoring/releases/tag/tracker-state) in [alroy-24/Mangrove_Monitoring](https://github.com/alroy-24/Mangrove_Monitoring)
 <!--END_SECTION:activity-->
 
 ## 🧰 Tech & tools
